@@ -15,7 +15,7 @@
 
  -->
 
-<a href="https://amon.brstore.us">
+<a href="https://amon.buildandrun.net">
   <img align="right" src="https://img.shields.io/badge/Developer-Amon-blue?style=flat-square&logo=" alt="Developer" />
 </a>
 
@@ -25,7 +25,7 @@
 <!-- Intro  -->
 <h3 align="center">
         <samp>&gt; Hey There!, I am
-                <b><a target="_blank" href="https://amon.brstore.us">Amon</a></b>
+                <b><a target="_blank" href="https://amon.buildandrun.net">Amon</a></b>
         </samp>
 </h3>
 
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
- <a href="https://brstore.us" target="blank">
+ <a href="https://buildandrun.net" target="blank">
   <img src="https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=medium&logoColor=white" alt="amon" />
  </a>
  <a href="https://www.linkedin.com/company/bandr/" target="_blank">
